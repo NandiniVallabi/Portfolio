@@ -1,0 +1,2648 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nandini Vallabi — Freelance AI/ML Engineer &amp; Full-Stack Builder</title>
+  <meta name="description" content="Freelance AI/ML Engineer & Full-Stack Builder in Hyderabad (Remote Global). Specializing in production Hybrid RAG systems, local zero-API-cost LLMs (Ollama), AI Agents, and FastAPI + React MVPs." />
+  <meta name="author" content="Nandini Vallabi" />
+
+  <!-- LinkedIn & Open Graph Social Preview Metadata -->
+  <meta property="og:title" content="Nandini Vallabi — Freelance AI/ML Engineer & Full-Stack Builder" />
+  <meta property="og:description" content="I build production-ready AI Agents, Hybrid RAG systems, local zero-API-cost LLMs, and full-stack FastAPI + React MVPs for startups and businesses." />
+  <meta property="og:url" content="https://nandinivallabi.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nandini Vallabi — AI Engineering Studio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nandini Vallabi — Freelance AI/ML Engineer & Full-Stack Builder" />
+  <meta name="twitter:description" content="Production Hybrid RAG systems, local zero-API-cost LLMs, AI Agents, and scalable FastAPI + React MVPs." />
+
+  <!-- Structured Person Schema for LinkedIn & Search Verification -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nandini Vallabi",
+    "jobTitle": "Freelance AI/ML Engineer & Full-Stack Builder",
+    "url": "https://nandinivallabi.github.io/",
+    "email": "mailto:nandhuchowdary5459@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/nandinivallabi22h71a5459",
+      "https://github.com/NandiniVallabi"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. BULLETPROOF DUAL-THEME CSS CUSTOM PROPERTIES (DARK & LIGHT)
+       ========================================================================== */
+    :root,
+    :root[data-theme="dark"] {
+      --bg-canvas: #05080f;
+      --bg-surface: rgba(13, 19, 32, 0.84);
+      --bg-surface-solid: #0d1320;
+      --bg-surface-elevated: #141d30;
+      --bg-header: rgba(5, 8, 15, 0.88);
+      --bg-terminal: #070b14;
+      --bg-terminal-bar: #0f172a;
+
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+
+      --accent-emerald: #10b981;
+      --accent-emerald-hover: #059669;
+      --accent-cyan: #06b6d4;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --accent-cyan-soft: rgba(6, 182, 212, 0.14);
+      --accent-border: rgba(16, 185, 129, 0.34);
+
+      --grid-line: rgba(148, 163, 184, 0.055);
+      --dot-color: rgba(16, 185, 129, 0.22);
+      --mesh-1: rgba(16, 185, 129, 0.16);
+      --mesh-2: rgba(6, 182, 212, 0.13);
+
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.26);
+      --shadow-card: 0 20px 44px -14px rgba(0, 0, 0, 0.65);
+      --shadow-cta: 0 10px 28px -6px rgba(16, 185, 129, 0.42);
+      --spotlight-color: rgba(16, 185, 129, 0.12);
+    }
+
+    :root[data-theme="light"] {
+      --bg-canvas: #f5f8fa;
+      --bg-surface: rgba(255, 255, 255, 0.88);
+      --bg-surface-solid: #ffffff;
+      --bg-surface-elevated: #edf2f7;
+      --bg-header: rgba(255, 255, 255, 0.92);
+      --bg-terminal: #0f172a;
+      --bg-terminal-bar: #1e293b;
+
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --accent-emerald: #00a88f;
+      --accent-emerald-hover: #008571;
+      --accent-cyan: #0284c7;
+      --accent-soft: rgba(0, 168, 143, 0.11);
+      --accent-cyan-soft: rgba(2, 132, 199, 0.1);
+      --accent-border: rgba(0, 168, 143, 0.34);
+
+      --grid-line: rgba(15, 23, 42, 0.045);
+      --dot-color: rgba(0, 168, 143, 0.22);
+      --mesh-1: rgba(0, 168, 143, 0.13);
+      --mesh-2: rgba(6, 182, 212, 0.11);
+
+      --border-subtle: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --shadow-card: 0 18px 38px -14px rgba(15, 23, 42, 0.09);
+      --shadow-cta: 0 10px 24px -6px rgba(0, 168, 143, 0.38);
+      --spotlight-color: rgba(0, 168, 143, 0.09);
+    }
+
+    /* ==========================================================================
+       2. RESET, ARCHITECTURAL CANVAS & BASE TYPOGRAPHY
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      background-image:
+        radial-gradient(circle at 14% 12%, var(--mesh-1) 0%, transparent 42%),
+        radial-gradient(circle at 86% 24%, var(--mesh-2) 0%, transparent 44%),
+        radial-gradient(circle at 22% 78%, var(--mesh-1) 0%, transparent 42%),
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+      color: var(--text-primary);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 1.35rem;
+    }
+
+    /* ==========================================================================
+       3. STICKY NAVIGATION HEADER & THEME SWITCHER
+       ========================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 80;
+      background: var(--bg-header);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-emerald), var(--accent-cyan));
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.65rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 0.35rem 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text-primary);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: var(--accent-emerald);
+      border-radius: 99px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      padding: 0.48rem 0.9rem;
+      border-radius: 999px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald);
+    }
+
+    .nav-hire-btn {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.52rem 1.1rem;
+      border-radius: 999px;
+      background: var(--accent-emerald);
+      color: #ffffff;
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-cta);
+      transition: all 0.2s ease;
+    }
+
+    @media (min-width: 640px) {
+      .nav-hire-btn {
+        display: inline-flex;
+      }
+    }
+
+    .nav-hire-btn:hover {
+      background: var(--accent-emerald-hover);
+      transform: translateY(-1px);
+    }
+
+    .mobile-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 1.1rem;
+    }
+
+    @media (min-width: 960px) {
+      .mobile-menu-btn {
+        display: none;
+      }
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding: 0.85rem 0 1.15rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 0.6rem 0.75rem;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--accent-soft);
+      color: var(--accent-emerald);
+    }
+
+    /* ==========================================================================
+       4. ASYMMETRIC 2-COLUMN HERO + INTERACTIVE AI PIPELINE CONSOLE
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      padding: 7.75rem 0 4.5rem;
+      background-image: radial-gradient(var(--dot-color) 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1.04fr 0.96fr;
+        gap: 3rem;
+      }
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+
+    .availability-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.42rem 0.95rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-emerald);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      margin-bottom: 1.35rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+      box-shadow: 0 0 10px var(--accent-emerald);
+      animation: pulseDot 2.2s infinite ease-in-out;
+    }
+
+    .hero-headline {
+      font-size: clamp(2.25rem, 4.4vw, 3.45rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--text-primary);
+      margin-bottom: 1.15rem;
+    }
+
+    .gradient-text {
+      background: linear-gradient(125deg, var(--accent-emerald) 10%, var(--accent-cyan) 90%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subcopy {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 560px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .social-verify-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .verify-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.44rem 0.88rem;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .verify-pill:hover {
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 12px;
+      background: var(--accent-emerald);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: none;
+      box-shadow: var(--shadow-cta);
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-emerald-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.45rem;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald);
+      transform: translateY(-2px);
+    }
+
+    /* Compact 4-Metric Proof Bar */
+    .proof-bar {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .proof-bar {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .proof-item {
+      padding: 0.85rem 0.9rem;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(10px);
+    }
+
+    .proof-value {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent-emerald);
+      line-height: 1.2;
+    }
+
+    .proof-label {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      margin-top: 0.2rem;
+      line-height: 1.3;
+    }
+
+    /* Interactive Live AI Pipeline & Architecture Console (Right Column) */
+    .console-shell {
+      background: var(--bg-terminal);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 26px 55px -15px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(6, 182, 212, 0.14);
+      color: #e2e8f0;
+    }
+
+    .console-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1rem;
+      background: var(--bg-terminal-bar);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      gap: 0.75rem;
+    }
+
+    .window-dots {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .window-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .console-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .console-live-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .console-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.4rem;
+      padding: 0.75rem 0.9rem;
+      background: rgba(15, 23, 42, 0.7);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .console-tab {
+      padding: 0.52rem 0.55rem;
+      border-radius: 9px;
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      color: #94a3b8;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .console-tab:hover {
+      color: #f8fafc;
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+
+    .console-tab.active {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: #10b981;
+      color: #34d399;
+    }
+
+    .console-body {
+      padding: 1.15rem;
+    }
+
+    .console-query-box {
+      padding: 0.75rem 0.9rem;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      margin-bottom: 0.95rem;
+    }
+
+    .console-query-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #38bdf8;
+      margin-bottom: 0.25rem;
+    }
+
+    .console-query-text {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: #f8fafc;
+    }
+
+    /* Node Flow Strip inside Console */
+    .node-flow-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.55rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .pipeline-node {
+      padding: 0.6rem 0.65rem;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      position: relative;
+    }
+
+    .node-step {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.64rem;
+      color: #34d399;
+      margin-bottom: 0.15rem;
+    }
+
+    .node-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+
+    .node-sub {
+      font-size: 0.68rem;
+      color: #94a3b8;
+      margin-top: 0.1rem;
+    }
+
+    /* Telemetry Metrics Row */
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.55rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .telemetry-cell {
+      padding: 0.55rem 0.7rem;
+      border-radius: 9px;
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .telemetry-k {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      color: #94a3b8;
+    }
+
+    .telemetry-v {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #34d399;
+      margin-top: 0.1rem;
+    }
+
+    .json-trace-box {
+      padding: 0.85rem 0.95rem;
+      border-radius: 10px;
+      background: #04070d;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      line-height: 1.55;
+      color: #cbd5e1;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+
+    .console-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: 0.85rem;
+    }
+
+    .run-sim-btn {
+      padding: 0.48rem 0.95rem;
+      border-radius: 8px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid #10b981;
+      color: #34d399;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .run-sim-btn:hover {
+      background: #10b981;
+      color: #05080f;
+    }
+
+    /* ==========================================================================
+       5. SHARED SECTIONS & GLASSMORPHIC SPOTLIGHT CARDS
+       ========================================================================== */
+    .section {
+      padding: 5.25rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2.85rem;
+    }
+
+    .section-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-emerald);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+    }
+
+    .spotlight-card {
+      position: relative;
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), var(--spotlight-color), transparent 45%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    .spotlight-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-border);
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    /* ==========================================================================
+       6. WHY HIRE ME (3 CLIENT ADVANTAGE PILLARS)
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 900px) {
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pillar-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-emerald);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .pillar-title {
+      font-size: 1.16rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    .pillar-desc {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.15rem;
+    }
+
+    .pillar-proof {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--accent-emerald);
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* ==========================================================================
+       6B. INTERACTIVE AI PROJECT SCOPE & SPRINT ESTIMATOR
+       ========================================================================== */
+    .estimator-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.65rem;
+    }
+
+    @media (min-width: 920px) {
+      .estimator-shell {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.65rem;
+      margin-bottom: 1.35rem;
+    }
+
+    @media (min-width: 560px) {
+      .choice-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .choice-btn {
+      text-align: left;
+      padding: 0.85rem 0.95rem;
+      border-radius: 12px;
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      transition: all 0.2s ease;
+    }
+
+    .choice-btn:hover {
+      border-color: var(--accent-emerald);
+    }
+
+    .choice-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-emerald);
+      box-shadow: 0 0 0 1px var(--accent-emerald);
+    }
+
+    .choice-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.18rem;
+    }
+
+    .choice-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .timeline-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .time-pill {
+      padding: 0.5rem 0.95rem;
+      border-radius: 999px;
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .time-pill.active,
+    .time-pill:hover {
+      background: var(--accent-emerald);
+      border-color: var(--accent-emerald);
+      color: #ffffff;
+    }
+
+    /* ==========================================================================
+       7. FEATURED CASE STUDIES (ALL 6 PROJECTS + SVG BANNERS)
+       ========================================================================== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-pill {
+      padding: 0.52rem 1.05rem;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill:hover,
+    .filter-pill.active {
+      background: var(--accent-emerald);
+      border-color: var(--accent-emerald);
+      color: #ffffff;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.65rem;
+    }
+
+    @media (min-width: 768px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .svg-banner {
+      width: 100%;
+      height: 108px;
+      border-radius: 12px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 1.05rem;
+      padding: 0.45rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .project-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent-emerald);
+      letter-spacing: 0.05em;
+    }
+
+    .project-title {
+      font-size: 1.16rem;
+      font-weight: 700;
+      margin: 0.4rem 0 0.65rem;
+    }
+
+    .pso-block {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+      margin-bottom: 1rem;
+    }
+
+    .pso-row strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .outcome-chip {
+      display: inline-block;
+      padding: 0.35rem 0.7rem;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent-emerald);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.42rem;
+    }
+
+    .tech-pill {
+      padding: 0.3rem 0.65rem;
+      border-radius: 7px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .card-footer-actions {
+      margin-top: 1.25rem;
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      gap: 0.55rem;
+    }
+
+    .btn-card {
+      flex: 1;
+      padding: 0.62rem 0.85rem;
+      border-radius: 10px;
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .btn-card:hover {
+      background: var(--accent-emerald);
+      border-color: var(--accent-emerald);
+      color: #ffffff;
+    }
+
+    /* ==========================================================================
+       8. PRODUCTIZED FREELANCE SERVICES & INTERACTIVE SCOPE ESTIMATOR
+       ========================================================================== */
+    .sprints-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.65rem;
+    }
+
+    @media (min-width: 900px) {
+      .sprints-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .sprint-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sprint-card.featured {
+      border: 2px solid var(--accent-emerald);
+    }
+
+    .sprint-badge {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.68rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-emerald);
+      margin-bottom: 0.75rem;
+    }
+
+    .deliverables-list {
+      list-style: none;
+      margin: 1.15rem 0 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+    }
+
+    .deliverables-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .check-mark {
+      color: var(--accent-emerald);
+      font-weight: 700;
+    }
+
+    /* ==========================================================================
+       9. EXPERIENCE & LEADERSHIP TIMELINE
+       ========================================================================== */
+    .timeline-stack {
+      position: relative;
+      padding-left: 1.75rem;
+      border-left: 2px solid var(--accent-border);
+      display: flex;
+      flex-direction: column;
+      gap: 1.45rem;
+      max-width: 900px;
+    }
+
+    .timeline-node {
+      position: relative;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2.23rem;
+      top: 1.65rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+      border: 3px solid var(--bg-canvas);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    /* ==========================================================================
+       10. CONTACT & PROJECT BRIEF BUILDER
+       ========================================================================== */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.85rem;
+    }
+
+    @media (min-width: 900px) {
+      .contact-layout {
+        grid-template-columns: 0.88fr 1.12fr;
+      }
+    }
+
+    .field-group {
+      margin-bottom: 1rem;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      color: var(--text-primary);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.78rem 0.95rem;
+      border-radius: 10px;
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-emerald);
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 560px) {
+      .form-row-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       11. ARCHITECTURE MODAL & TOAST
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 7, 18, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      max-width: 720px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 1.85rem;
+      position: relative;
+      box-shadow: 0 28px 60px -15px rgba(0, 0, 0, 0.75);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.15rem;
+      right: 1.15rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+
+    .node-step-card {
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 0.65rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 120;
+      padding: 0.82rem 1.2rem;
+      border-radius: 10px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-left: 4px solid var(--accent-emerald);
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      padding: 2.25rem 0;
+      background: var(--bg-surface-solid);
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       STICKY HEADER NAVIGATION
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
+        <a href="#home" class="brand">
+          <span class="brand-mark">NV</span>
+          <span>Nandini Vallabi</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#why-me">Why Me</a>
+          <a href="#estimator">Scope Estimator</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Sprints</a>
+          <a href="#experience">Track Record</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" id="themeBtn" class="theme-toggle" aria-label="Switch Light or Dark Theme">
+            <span id="themeIcon">☀️</span>
+            <span id="themeLabel">Light</span>
+          </button>
+          <a href="#contact" class="nav-hire-btn">Let's Talk →</a>
+          <button type="button" id="burgerBtn" class="mobile-menu-btn" aria-label="Open Navigation Menu">☰</button>
+        </div>
+      </div>
+
+      <div id="mobileDrawer" class="mobile-drawer">
+        <a href="#home" class="drawer-link">Home</a>
+        <a href="#why-me" class="drawer-link">Why Me</a>
+        <a href="#estimator" class="drawer-link">Scope Estimator</a>
+        <a href="#projects" class="drawer-link">Projects</a>
+        <a href="#services" class="drawer-link">Sprints</a>
+        <a href="#experience" class="drawer-link">Track Record</a>
+        <a href="#contact" class="drawer-link" style="color: var(--accent-emerald); font-weight: 600;">Let's Talk →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       ASYMMETRIC 2-COLUMN HERO + LIVE AI PIPELINE CONSOLE
+       ======================================================================== -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left Column: Positioning, Value Prop, CTAs & 4-Metric Proof Bar -->
+        <div>
+          <div class="availability-pill">
+            <span class="status-dot"></span>
+            <span>Available for Freelance Sprints &amp; AI Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Nandini Vallabi — I Build Production-Ready <span class="gradient-text">AI Agents, Hybrid RAG Systems</span> &amp; Full-Stack MVPs.
+          </h1>
+
+          <p class="hero-subcopy">
+            AI/ML Engineer &amp; Full-Stack Builder in Hyderabad (working remotely worldwide) with <strong>1 year of hands-on production experience</strong> delivering hybrid search engines, zero-API-cost local Ollama deployments, and FastAPI + React applications.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#estimator" class="btn-primary">Start a Project →</a>
+            <a href="#projects" class="btn-secondary">Explore Case Studies ↓</a>
+          </div>
+
+          <!-- Prominent GitHub & LinkedIn Verification Pills -->
+          <div class="social-verify-row" aria-label="Verified Developer Profiles">
+            <a href="https://github.com/NandiniVallabi" target="_blank" rel="noopener noreferrer" class="verify-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>github.com/NandiniVallabi ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/nandinivallabi22h71a5459" target="_blank" rel="noopener noreferrer" class="verify-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+              <span>LinkedIn Profile ↗</span>
+            </a>
+            <a href="mailto:nandhuchowdary5459@gmail.com" class="verify-pill">
+              <span>✉ nandhuchowdary5459@gmail.com</span>
+            </a>
+          </div>
+
+          <!-- Compact 4-Metric Proof Bar -->
+          <div class="proof-bar">
+            <div class="proof-item">
+              <div class="proof-value">6+</div>
+              <div class="proof-label">Shipped AI &amp; Full-Stack Systems</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">$0/Token</div>
+              <div class="proof-label">Local LLM Option</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">63+</div>
+              <div class="proof-label">Hackathon Teams Coordinated</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">&lt;24h</div>
+              <div class="proof-label">Proposal Turnaround</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Live AI Pipeline & Architecture Console -->
+        <div class="console-shell" aria-label="Interactive AI System Architecture Console">
+          <div class="console-topbar">
+            <div class="window-dots">
+              <span style="background:#ef4444;"></span>
+              <span style="background:#f59e0b;"></span>
+              <span style="background:#10b981;"></span>
+            </div>
+            <div class="console-title">nandini-ai-studio // live-pipeline-trace</div>
+            <div class="console-live-tag">● LIVE DEMO</div>
+          </div>
+
+          <!-- 3 Interactive Demo Switcher Tabs -->
+          <div class="console-tabs" role="tablist">
+            <button type="button" class="console-tab active" data-demo="hybrid-rag">Hybrid RAG Search</button>
+            <button type="button" class="console-tab" data-demo="local-ollama">Local Ollama Edge</button>
+            <button type="button" class="console-tab" data-demo="edusync-video">EduSync Video AI</button>
+          </div>
+
+          <h1 class="hero-headline">
+            I build production <span class="gradient-text">RAG systems, AI Agents,</span> and full-stack MVPs.
+          </h1>
+
+          <p class="hero-subcopy">
+            I’m <strong>Nandini Vallabi</strong>, an AI/ML Engineer &amp; Full-Stack Builder in Hyderabad (working remotely worldwide) with <strong>1 year of hands-on experience</strong> shipping hybrid search engines, zero-API-cost local Ollama deployments, and FastAPI + React web apps.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn-primary">Hire Me / Start a Project</a>
+            <a href="#projects" class="btn-secondary">Explore Case Studies ↓</a>
+          </div>
+
+          <!-- Compact 4-Metric Proof Bar -->
+          <div class="proof-bar">
+            <div class="proof-item">
+              <div class="proof-value">6+</div>
+              <div class="proof-label">AI &amp; Full-Stack Systems</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">$0/Token</div>
+              <div class="proof-label">Local LLM Option</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">63+</div>
+              <div class="proof-label">Hackathon Teams Coordinated</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">&lt;24h</div>
+              <div class="proof-label">Proposal Turnaround</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Live AI Pipeline & Architecture Console -->
+        <div class="console-shell" aria-label="Interactive AI System Architecture Console">
+          <div class="console-topbar">
+            <div class="window-dots">
+              <span style="background:#ef4444;"></span>
+              <span style="background:#f59e0b;"></span>
+              <span style="background:#10b981;"></span>
+            </div>
+            <div class="console-title">nandini-ai-studio // live-pipeline-trace</div>
+            <div class="console-live-tag">● LIVE DEMO</div>
+          </div>
+
+          <!-- 3 Interactive Demo Switcher Tabs -->
+          <div class="console-tabs" role="tablist">
+            <button type="button" class="console-tab active" data-demo="hybrid-rag">1. Hybrid RAG</button>
+            <button type="button" class="console-tab" data-demo="local-ollama">2. Local Ollama</button>
+            <button type="button" class="console-tab" data-demo="edusync-video">3. EduSync AI</button>
+          </div>
+
+          <div class="console-body">
+            <div class="console-query-box">
+              <div class="console-query-label" id="simPromptLabel">INCOMING QUERY // ENTERPRISE KNOWLEDGE BASE</div>
+              <div class="console-query-text" id="simPromptText">"Find SLA penalty clauses in Vendor_Agreement_2026.pdf"</div>
+            </div>
+
+            <!-- 3-Node Architecture Flow -->
+            <div class="node-flow-row" id="simNodesContainer"></div>
+
+            <!-- Latency, Confidence & Cost Metrics -->
+            <div class="telemetry-strip">
+              <div class="telemetry-cell">
+                <div class="telemetry-k">LATENCY</div>
+                <div class="telemetry-v" id="simLatency">142 ms</div>
+              </div>
+              <div class="telemetry-cell">
+                <div class="telemetry-k">CONFIDENCE</div>
+                <div class="telemetry-v" id="simConfidence">98.4%</div>
+              </div>
+              <div class="telemetry-cell">
+                <div class="telemetry-k">INFERENCE COST</div>
+                <div class="telemetry-v" id="simCost">$0.0004</div>
+              </div>
+            </div>
+
+            <!-- Sample JSON / Output Trace -->
+            <pre class="json-trace-box" id="simJsonTrace"></pre>
+
+            <div class="console-footer">
+              <span class="font-mono" style="font-size:0.7rem; color:#94a3b8;" id="simStackBadge">Stack: FastAPI · BM25 · Qdrant · Cross-Encoder</span>
+              <button type="button" id="reRunTraceBtn" class="run-sim-btn">↻ Run Trace</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       WHY HIRE ME (3 CLIENT ADVANTAGE PILLARS)
+       ======================================================================== -->
+  <section id="why-me" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// WHY FOUNDERS &amp; TEAMS HIRE ME</div>
+        <h2 class="section-title">One Engineer From Prototype to Production</h2>
+        <p class="section-subtitle">
+          Most AI freelancers stop at a Jupyter notebook. I deliver complete, containerized systems with clean APIs, databases, and responsive frontends.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1 -->
+        <article class="spotlight-card">
+          <div class="pillar-badge">01</div>
+          <h3 class="pillar-title">End-to-End Full-Stack Ownership</h3>
+          <p class="pillar-desc">
+            No handoff friction between an AI researcher and a web developer. I architect the Python/FastAPI backend, PostgreSQL/MongoDB schema, JWT authentication, React UI, and Docker deployment myself.
+          </p>
+          <div class="pillar-proof">PROOF: Shipped multi-tenant LMS &amp; AI apps end-to-end</div>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="spotlight-card">
+          <div class="pillar-badge">02</div>
+          <h3 class="pillar-title">Zero-API-Cost Privacy-First AI</h3>
+          <p class="pillar-desc">
+            Worried about OpenAI bills or sending sensitive PDFs to third-party APIs? I deploy self-hosted Ollama, Gemma, Whisper, and ChromaDB/FAISS pipelines on your own cloud or local GPU server.
+          </p>
+          <div class="pillar-proof">PROOF: Built AuraLife ($0/token local vault) &amp; RTX edge benchmarks</div>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="spotlight-card">
+          <div class="pillar-badge">03</div>
+          <h3 class="pillar-title">Clear Stakeholder Communication</h3>
+          <p class="pillar-desc">
+            Backed by facilitating M.Tech/MCA AI workshops at VNR VJIET and Open Saturday bootcamps, I translate complex retrieval and model trade-offs into plain English with daily async progress updates.
+          </p>
+          <div class="pillar-proof">PROOF: Trained 500+ learners &amp; led 63-team hackathons</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INTERACTIVE AI PROJECT SCOPE & SPRINT ESTIMATOR
+       ======================================================================== -->
+  <section id="estimator" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// INTERACTIVE SCOPE &amp; SPRINT ESTIMATOR</div>
+        <h2 class="section-title">Plan Your AI Build in 15 Seconds</h2>
+        <p class="section-subtitle">
+          Select your primary business goal and target timeline to generate a recommended architecture stack, deliverable checklist, and pre-filled project brief.
+        </p>
+      </div>
+
+      <div class="estimator-shell">
+        <!-- Step 1 & 2 Controls -->
+        <div class="spotlight-card">
+          <div class="project-tag" style="margin-bottom:0.65rem;">1. SELECT YOUR PRIMARY BUSINESS GOAL</div>
+          <div class="choice-grid" id="goalChoices">
+            <button type="button" class="choice-btn active" data-goal="knowledge-bot">
+              <div class="choice-title">Internal Knowledge Bot</div>
+              <div class="choice-sub">Accurate Q&amp;A over PDFs, SOPs &amp; docs with citations</div>
+            </button>
+            <button type="button" class="choice-btn" data-goal="slash-api-bills">
+              <div class="choice-title">Slash OpenAI API Bills</div>
+              <div class="choice-sub">Self-hosted Ollama / open-source LLM deployment</div>
+            </button>
+            <button type="button" class="choice-btn" data-goal="ai-saas-mvp">
+              <div class="choice-title">Launch AI SaaS MVP</div>
+              <div class="choice-sub">Full-stack FastAPI + React + Auth + AI workflow</div>
+            </button>
+            <button type="button" class="choice-btn" data-goal="multimodal-pipeline">
+              <div class="choice-title">Automated Video/Audio Pipeline</div>
+              <div class="choice-sub">Whisper transcription, Video RAG &amp; lip-sync</div>
+            </button>
+          </div>
+
+          <div class="project-tag" style="margin-bottom:0.65rem;">2. TARGET LAUNCH TIMELINE</div>
+          <div class="timeline-pills" id="timelineChoices">
+            <button type="button" class="time-pill active" data-time="1 Week Fast-Track Sprint">1 Week Fast-Track</button>
+            <button type="button" class="time-pill" data-time="2 Weeks Production Build">2 Weeks Production</button>
+            <button type="button" class="time-pill" data-time="3–4 Weeks Full SaaS MVP">3–4 Weeks Full MVP</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Blueprint Output Card -->
+        <div class="spotlight-card" style="display:flex; flex-direction:column; justify-content:space-between; border-color:var(--accent-border);">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+              <span class="project-tag">RECOMMENDED ARCHITECTURE</span>
+              <span class="outcome-chip" id="estTimelineBadge" style="margin-bottom:0;">1 Week Fast-Track Sprint</span>
+            </div>
+            <h3 id="estBlueprintTitle" style="font-size:1.28rem; font-weight:700; margin-bottom:0.5rem;">
+              Hybrid RAG Knowledge Assistant
+            </h3>
+            <p id="estBlueprintSummary" style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1rem;">
+              Combines BM25 keyword search + dense vector retrieval with cross-encoder reranking so your team gets page-cited answers without hallucinations.
+            </p>
+
+            <div class="font-mono" style="font-size:0.72rem; text-transform:uppercase; color:var(--accent-emerald); margin-bottom:0.45rem;">Recommended Stack</div>
+            <div id="estStackTags" class="tech-tags" style="margin-bottom:1.1rem;"></div>
+
+            <div class="font-mono" style="font-size:0.72rem; text-transform:uppercase; color:var(--accent-emerald); margin-bottom:0.45rem;">Included Deliverables</div>
+            <ul id="estDeliverablesList" class="deliverables-list" style="margin:0 0 1.35rem;"></ul>
+          </div>
+
+          <button type="button" id="lockEstimatorBtn" class="btn-primary" style="width:100%;">
+            Lock This Scope Into Project Brief →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FEATURED CASE STUDIES (ALL 6 AUTHENTIC PROJECTS)
+       ======================================================================== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// PRODUCTION CASE STUDIES</div>
+        <h2 class="section-title">Systems Built &amp; Shipped</h2>
+        <p class="section-subtitle">
+          Filter by domain and click <strong>Inspect Architecture</strong> for node-level system flow or <strong>60s Walkthrough</strong> to preview the demo flow.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist">
+        <button type="button" class="filter-pill active" data-filter="all">All Projects (6)</button>
+        <button type="button" class="filter-pill" data-filter="rag-agents">RAG &amp; Agents</button>
+        <button type="button" class="filter-pill" data-filter="fullstack-lms">Full-Stack &amp; LMS</button>
+        <button type="button" class="filter-pill" data-filter="multimodal-edge">Multi-Modal &amp; Edge AI</button>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       EXPERIENCE & LEADERSHIP TIMELINE + ENDORSEMENTS
+       ======================================================================== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// TRACK RECORD, LEADERSHIP &amp; VERIFICATION</div>
+        <h2 class="section-title">Engineering Experience &amp; Community Impact</h2>
+        <p class="section-subtitle">
+          Real production delivery at Codegnan IT Solutions and Zidio Development, backed by academic bootcamps and national hackathon leadership.
+        </p>
+      </div>
+
+      <div class="timeline-stack" style="margin-bottom:2.75rem;">
+        <article class="spotlight-card timeline-node">
+          <span class="timeline-dot"></span>
+          <div class="project-tag">Codegnan IT Solutions · Hyderabad</div>
+          <h3 style="font-size:1.18rem; font-weight:700; margin:0.35rem 0 0.55rem;">AI/ML Engineer &amp; Technical Trainer</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            Architected the multi-tenant <strong>Guided Projects &amp; Corporate Relations LMS Microservice</strong> with FastAPI, JWT role-based authentication, PostgreSQL/MongoDB persistence, automated email notifications, and mentor analytics feedback. Delivered hands-on GenAI, Agentic AI, ML, and Deep Learning curricula across full-stack cohorts.
+          </p>
+        </article>
+
+        <article class="spotlight-card timeline-node">
+          <span class="timeline-dot"></span>
+          <div class="project-tag">Zidio Development · Remote</div>
+          <h3 style="font-size:1.18rem; font-weight:700; margin:0.35rem 0 0.55rem;">Data Science &amp; Analytics Intern</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            Built <strong>RetailPulse</strong>, combining RFM customer segmentation with time-series demand forecasting models and an interactive KPI dashboard to guide retail inventory purchasing and reduce stockouts.
+          </p>
+        </article>
+
+        <article class="spotlight-card timeline-node">
+          <span class="timeline-dot"></span>
+          <div class="project-tag">Workshops &amp; National Hackathons</div>
+          <h3 style="font-size:1.18rem; font-weight:700; margin:0.35rem 0 0.55rem;">Workshop Facilitator &amp; Hackathon Lead</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            Facilitated a 5-day AI &amp; Agentic AI bootcamp and hackathon for M.Tech/MCA students at <strong>VNR VJIET</strong> alongside <strong>Open Saturday</strong> workshops. Coordinated a 12-hour internal hackathon for <strong>63 competing teams</strong> at Codegnan, and served as Team Lead at <strong>Agentathon 2025</strong> (Malla Reddy University) and <strong>VRSEC AI Autonomous Hackathon</strong>.
+          </p>
+        </article>
+      </div>
+
+      <!-- Stakeholder & Track Record Proof Strip -->
+      <div class="pillars-grid">
+        <div class="spotlight-card">
+          <div class="project-tag">ACADEMIC &amp; BOOTCAMP IMPACT</div>
+          <h4 style="font-size:1.05rem; font-weight:700; margin:0.35rem 0 0.45rem;">VNR VJIET 5-Day M.Tech/MCA AI Bootcamp</h4>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">
+            Guided postgraduate engineering cohorts from LLM fundamentals to building and demoing live Agentic AI prototypes during the capstone hackathon.
+          </p>
+        </div>
+        <div class="spotlight-card">
+          <div class="project-tag">EXECUTION AT SCALE</div>
+          <h4 style="font-size:1.05rem; font-weight:700; margin:0.35rem 0 0.45rem;">12-Hour 63-Team Hackathon Coordination</h4>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">
+            Managed technical problem statements, mentor triage, and live evaluation workflows for 63 competing engineering teams under tight sprint deadlines.
+          </p>
+        </div>
+        <div class="spotlight-card">
+          <div class="project-tag">PRODUCTION FULL-STACK DELIVERY</div>
+          <h4 style="font-size:1.05rem; font-weight:700; margin:0.35rem 0 0.45rem;">Codegnan &amp; Zidio Engineering Track Record</h4>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">
+            Proven ability to ship clean FastAPI services, relational/NoSQL schemas, and data-driven ML dashboards ready for real-world users.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       EXPERIENCE & LEADERSHIP TIMELINE
+       ======================================================================== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// EXPERIENCE &amp; LEADERSHIP</div>
+        <h2 class="section-title">Engineering Roles &amp; Community Impact</h2>
+        <p class="section-subtitle">
+          Production software delivery paired with technical training and national hackathon leadership.
+        </p>
+      </div>
+
+      <div class="timeline-stack">
+        <article class="spotlight-card timeline-node">
+          <span class="timeline-dot"></span>
+          <div class="project-tag">Codegnan IT Solutions · Hyderabad</div>
+          <h3 style="font-size:1.18rem; font-weight:700; margin:0.35rem 0 0.55rem;">AI/ML Engineer &amp; Technical Trainer</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            Architected the multi-tenant <strong>Guided Projects &amp; Corporate Relations LMS Microservice</strong> with JWT role-based authentication, canonical single-enrollment deduplication across PostgreSQL and MongoDB, and mentor analytics. Delivered hands-on GenAI, Agentic AI, ML, and Deep Learning curricula across full-stack cohorts.
+          </p>
+        </article>
+
+        <article class="spotlight-card timeline-node">
+          <span class="timeline-dot"></span>
+          <div class="project-tag">Zidio Development · Remote</div>
+          <h3 style="font-size:1.18rem; font-weight:700; margin:0.35rem 0 0.55rem;">Data Science &amp; Analytics Intern</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            Built <strong>RetailPulse</strong>, combining RFM customer segmentation with time-series demand forecasting models and an interactive KPI dashboard to guide retail inventory purchasing and reduce stockouts.
+          </p>
+        </article>
+
+        <article class="spotlight-card timeline-node">
+          <span class="timeline-dot"></span>
+          <div class="project-tag">Workshops &amp; National Hackathons</div>
+          <h3 style="font-size:1.18rem; font-weight:700; margin:0.35rem 0 0.55rem;">Workshop Facilitator &amp; Hackathon Lead</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            Facilitated a 5-day AI &amp; Agentic AI bootcamp and hackathon for M.Tech/MCA students at <strong>VNR VJIET</strong> alongside <strong>Open Saturday</strong> workshops. Coordinated a 12-hour internal hackathon for <strong>63 competing teams</strong> at Codegnan, and served as Team Lead at <strong>Agentathon 2025</strong> (Malla Reddy University) and <strong>VRSEC AI Autonomous Hackathon</strong>.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CONTACT & PROJECT BRIEF BUILDER
+       ======================================================================== -->
+  <section id="contact" class="section" style="border-bottom:none;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// START A CONVERSATION</div>
+        <h2 class="section-title">Let’s Scope Your AI or Full-Stack Project</h2>
+        <p class="section-subtitle">
+          Reach out directly at <strong>nandhuchowdary5459@gmail.com</strong> or generate a structured project brief below—I reply within 24 hours with a concrete technical plan.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Direct Contact & GitHub Cards -->
+        <div style="display:flex; flex-direction:column; gap:1.25rem;">
+          <div class="spotlight-card">
+            <div class="project-tag">DIRECT EMAIL</div>
+            <h3 style="font-size:1.15rem; font-weight:700; word-break:break-all; margin:0.35rem 0 0.65rem;">
+              <a href="mailto:nandhuchowdary5459@gmail.com">nandhuchowdary5459@gmail.com</a>
+            </h3>
+            <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1.15rem;">
+              Best for freelance sprint inquiries, RAG architecture consultations, or MVP builds.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+              <button type="button" id="copyEmailBtn" class="btn-primary" style="padding:0.68rem 1.2rem; font-size:0.86rem;">Copy Email</button>
+              <a href="mailto:nandhuchowdary5459@gmail.com?subject=Freelance%20AI%20Project%20Inquiry" class="btn-secondary" style="padding:0.68rem 1.15rem; font-size:0.86rem;">Open Mail App ↗</a>
+            </div>
+          </div>
+
+          <div class="spotlight-card">
+            <div class="project-tag">OPEN SOURCE &amp; AVAILABILITY</div>
+            <h3 style="font-size:1.12rem; font-weight:700; margin:0.35rem 0 0.65rem;">Hyderabad, India (IST) · Remote Global</h3>
+            <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1.15rem;">
+              Flexible overlap with US, UK/EU, and APAC startup teams. Verify my public repositories and LinkedIn profile directly below.
+            </p>
+            <div style="display:flex; flex-direction:column; gap:0.6rem;">
+              <a href="https://github.com/NandiniVallabi" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width:100%; padding:0.7rem;">
+                GitHub: @NandiniVallabi ↗
+              </a>
+              <a href="https://www.linkedin.com/in/nandinivallabi22h71a5459" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width:100%; padding:0.7rem;">
+                LinkedIn: /in/nandinivallabi22h71a5459 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Brief Builder Form -->
+        <form id="briefForm" class="spotlight-card">
+          <div class="project-tag">STRUCTURED INQUIRY</div>
+          <h3 style="font-size:1.25rem; font-weight:700; margin:0.3rem 0 1.1rem;">Project Brief Builder</h3>
+
+          <div class="field-group">
+            <label for="sprintSelect">Selected Sprint / Engagement Scope</label>
+            <select id="sprintSelect" class="form-control">
+              <option value="Custom Hybrid RAG Knowledge Assistant (1–2 Weeks)">Custom Hybrid RAG Knowledge Assistant (1–2 Weeks)</option>
+              <option value="Local / Open-Source LLM Migration (1 Week)">Local / Open-Source LLM Migration (1 Week)</option>
+              <option value="AI SaaS MVP / Full-Stack Prototype (2–4 Weeks)">AI SaaS MVP / Full-Stack Prototype (2–4 Weeks)</option>
+              <option value="Custom Multimodal / Full-Stack Build">Custom Multimodal / Full-Stack Build</option>
+            </select>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field-group">
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" class="form-control" placeholder="Alex Rivera" required />
+            </div>
+            <div class="field-group">
+              <label for="clientEmail">Your Email</label>
+              <input type="email" id="clientEmail" class="form-control" placeholder="alex@company.com" required />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="clientNotes">Project Goals, Data Sources &amp; Target Timeline</label>
+            <textarea id="clientNotes" rows="4" class="form-control" placeholder="Tell me about your product goals, document/data types, cloud vs. local LLM preference, and desired launch date..." required></textarea>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+            <button type="submit" class="btn-primary" style="flex:1;">Send Brief via Email →</button>
+            <button type="button" id="copyBriefBtn" class="btn-secondary" style="padding:0.82rem 1.15rem;">Copy Brief</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 <strong>Nandini Vallabi</strong> · Freelance AI/ML Engineer &amp; Full-Stack Builder</div>
+      <div style="display:flex; flex-wrap:wrap; gap:1.25rem;">
+        <a href="mailto:nandhuchowdary5459@gmail.com">nandhuchowdary5459@gmail.com</a>
+        <a href="https://github.com/NandiniVallabi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/nandinivallabi22h71a5459" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#projects">Case Studies</a>
+        <a href="#services">Sprints</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARCHITECTURE INSPECTION MODAL -->
+  <div id="archModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" id="closeModalBtn" class="modal-close" aria-label="Close Architecture Modal">✕</button>
+      <div id="modalTag" class="project-tag"></div>
+      <h3 id="modalTitle" class="project-title" style="font-size:1.45rem; padding-right:2.25rem;"></h3>
+      <div id="modalOutcome" class="outcome-chip"></div>
+      <div id="modalPso" class="pso-block" style="margin-bottom:1.15rem;"></div>
+
+      <h4 class="font-mono" style="font-size:0.76rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent-emerald); margin-bottom:0.65rem;">Node-by-Node Architecture Flow</h4>
+      <div id="modalNodes"></div>
+
+      <h4 class="font-mono" style="font-size:0.76rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent-emerald); margin:1.1rem 0 0.65rem;">Client Deliverables &amp; Stack</h4>
+      <div id="modalDeliverables" style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:0.85rem;"></div>
+      <div id="modalTags" class="tech-tags" style="margin-bottom:1.5rem;"></div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; justify-content:flex-end;">
+        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding:0.72rem 1.2rem; display:none;">
+          Inspect Repository ↗
+        </a>
+        <button type="button" id="modalScopeBtn" class="btn-primary" style="padding:0.72rem 1.35rem;">
+          Build Something Similar →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 60S WALKTHROUGH DEMO MODAL -->
+  <div id="demoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+    <div class="modal-dialog">
+      <button type="button" id="closeDemoModalBtn" class="modal-close" aria-label="Close Walkthrough Modal">✕</button>
+      <div id="demoModalTag" class="project-tag">60-SECOND WALKTHROUGH PREVIEW</div>
+      <h3 id="demoModalTitle" class="project-title" style="font-size:1.4rem; padding-right:2.25rem;"></h3>
+      <p id="demoModalSubtitle" style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1.1rem;"></p>
+
+      <!-- Interactive Storyboard / Video Placeholder Frame -->
+      <div style="border-radius:14px; background:var(--bg-terminal); border:1px solid var(--accent-border); padding:1.25rem; color:#e2e8f0; margin-bottom:1.15rem;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.85rem;">
+          <span class="font-mono" style="font-size:0.72rem; color:#34d399;">● DEMO STORYBOARD // 00:00 → 01:00</span>
+          <a id="demoExternalVideoLink" href="#" target="_blank" rel="noopener noreferrer" class="font-mono" style="font-size:0.72rem; color:#38bdf8; text-decoration:underline;">
+            Watch External Loom/YouTube Video ↗
+          </a>
+        </div>
+        <div id="demoStoryboardSteps" style="display:flex; flex-direction:column; gap:0.65rem;"></div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; justify-content:flex-end;">
+        <button type="button" id="demoRequestLiveBtn" class="btn-primary" style="padding:0.72rem 1.35rem;">
+          Request Live Screen-Share Demo →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST FEEDBACK -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const EMAIL = "nandhuchowdary5459@gmail.com";
+
+      /* ======================================================================
+         1. BULLETPROOF LIGHT & DARK THEME ENGINE
+         ====================================================================== */
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById("themeBtn");
+      const themeIcon = document.getElementById("themeIcon");
+      const themeLabel = document.getElementById("themeLabel");
+
+      function applyTheme(theme) {
+        const mode = theme === "light" ? "light" : "dark";
+        htmlEl.setAttribute("data-theme", mode);
+        if (mode === "light") {
+          themeIcon.textContent = "🌙";
+          themeLabel.textContent = "Dark";
+        } else {
+          themeIcon.textContent = "☀️";
+          themeLabel.textContent = "Light";
+        }
+        try {
+          localStorage.setItem("nv_studio_theme", mode);
+        } catch (e) {}
+      }
+
+      let savedTheme = "dark";
+      try {
+        const stored = localStorage.getItem("nv_studio_theme");
+        if (stored === "light" || stored === "dark") savedTheme = stored;
+      } catch (e) {}
+      applyTheme(savedTheme);
+
+      themeBtn.addEventListener("click", function () {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+        showToast("Switched to " + (next === "dark" ? "Dark" : "Light") + " theme");
+      });
+
+      /* ======================================================================
+         2. MOBILE DRAWER & ACTIVE NAV LINK OBSERVER
+         ====================================================================== */
+      const burgerBtn = document.getElementById("burgerBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+
+      burgerBtn.addEventListener("click", function () {
+        mobileDrawer.classList.toggle("open");
+      });
+
+      document.querySelectorAll(".drawer-link").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileDrawer.classList.remove("open");
+        });
+      });
+
+      /* ======================================================================
+         3. INTERACTIVE HERO AI PIPELINE & ARCHITECTURE CONSOLE
+         ====================================================================== */
+      const SIM_DEMOS = {
+        "hybrid-rag": {
+          label: "INCOMING QUERY // ENTERPRISE HYBRID RAG",
+          prompt: '"Find SLA penalty clauses in Vendor_Agreement_2026.pdf"',
+          latency: "142 ms",
+          confidence: "98.4%",
+          cost: "$0.0004",
+          stack: "Stack: FastAPI · BM25 · Qdrant · Cross-Encoder Reranker",
+          nodes: [
+            { step: "NODE 01", name: "BM25 + Dense", sub: "Top-20 Dual Recall" },
+            { step: "NODE 02", name: "RRF + Rerank", sub: "Cross-Encoder Top-3" },
+            { step: "NODE 03", name: "Grounded LLM", sub: "Page-Cited Answer" }
+          ],
+          trace: '{\n  "status": "200_OK",\n  "retrieval_mode": "hybrid_bm25_dense_rrf",\n  "top_citation": "Vendor_Agreement_2026.pdf (Section 8.2, p.14)",\n  "hallucination_check": "PASSED (faithfulness=0.98)",\n  "answer": "99.9% monthly uptime SLA; 5% fee credit per 30m downtime."\n}'
+        },
+        "local-ollama": {
+          label: "LOCAL VAULT QUERY // 100% AIR-GAPPED OLLAMA",
+          prompt: '"Summarize Q4 tax invoices & flag duplicate vendor charges"',
+          latency: "210 ms",
+          confidence: "96.9%",
+          cost: "$0.0000",
+          stack: "Stack: FastAPI · Ollama (4B) · ChromaDB · Docker Compose",
+          nodes: [
+            { step: "NODE 01", name: "ChromaDB Vault", sub: "On-Disk Embeddings" },
+            { step: "NODE 02", name: "Ollama Local", sub: "4B Quantized Model" },
+            { step: "NODE 03", name: "Zero Egress", sub: "100% Private Host" }
+          ],
+          trace: '{\n  "status": "200_OK",\n  "inference_host": "localhost:11434 (Docker Air-Gapped)",\n  "external_api_calls": 0,\n  "recurring_token_cost": "$0.00",\n  "finding": "Flagged 2 duplicate invoices (#INV-409, #INV-412)."\n}'
+        },
+        "edusync-video": {
+          label: "MULTIMODAL PIPELINE // EDUSYNC VIDEO RAG",
+          prompt: '"Jump to lecture timestamp explaining Backpropagation gradients"',
+          latency: "185 ms",
+          confidence: "97.6%",
+          cost: "$0.0002",
+          stack: "Stack: Whisper/Groq · Gemini · FFmpeg · Video RAG",
+          nodes: [
+            { step: "NODE 01", name: "Whisper ASR", sub: "Word-Level Timestamps" },
+            { step: "NODE 02", name: "Video RAG", sub: "Semantic Chapter Index" },
+            { step: "NODE 03", name: "FFmpeg + Sync", sub: "Clip & Avatar Render" }
+          ],
+          trace: '{\n  "status": "200_OK",\n  "matched_segment": "Module_04_NeuralNets.mp4 @ [18:42 - 22:15]",\n  "transcript_confidence": 0.976,\n  "action": "Clipped 3m33s segment & queued avatar lip-sync." \n}'
+        }
+      };
+
+      let activeDemoKey = "hybrid-rag";
+      const simPromptLabel = document.getElementById("simPromptLabel");
+      const simPromptText = document.getElementById("simPromptText");
+      const simNodesContainer = document.getElementById("simNodesContainer");
+      const simLatency = document.getElementById("simLatency");
+      const simConfidence = document.getElementById("simConfidence");
+      const simCost = document.getElementById("simCost");
+      const simJsonTrace = document.getElementById("simJsonTrace");
+      const simStackBadge = document.getElementById("simStackBadge");
+
+      function renderConsoleDemo(key, jitter) {
+        const d = SIM_DEMOS[key] || SIM_DEMOS["hybrid-rag"];
+        activeDemoKey = key;
+        simPromptLabel.textContent = d.label;
+        simPromptText.textContent = d.prompt;
+        simConfidence.textContent = d.confidence;
+        simCost.textContent = d.cost;
+        simStackBadge.textContent = d.stack;
+
+        if (jitter) {
+          const base = parseInt(d.latency, 10);
+          const varied = base + Math.floor(Math.random() * 19) - 9;
+          simLatency.textContent = varied + " ms";
+        } else {
+          simLatency.textContent = d.latency;
+        }
+
+        simNodesContainer.innerHTML = d.nodes.map(function (n) {
+          return (
+            '<div class="pipeline-node">' +
+              '<div class="node-step">' + n.step + '</div>' +
+              '<div class="node-name">' + n.name + '</div>' +
+              '<div class="node-sub">' + n.sub + '</div>' +
+            '</div>'
+          );
+        }).join("");
+
+        simJsonTrace.textContent = d.trace;
+      }
+
+      renderConsoleDemo("hybrid-rag", false);
+
+      document.querySelectorAll(".console-tab").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          document.querySelectorAll(".console-tab").forEach(function (t) { t.classList.remove("active"); });
+          tab.classList.add("active");
+          renderConsoleDemo(tab.getAttribute("data-demo"), false);
+        });
+      });
+
+      document.getElementById("reRunTraceBtn").addEventListener("click", function () {
+        renderConsoleDemo(activeDemoKey, true);
+        showToast("Pipeline trace executed!");
+      });
+
+      /* ======================================================================
+         3B. INTERACTIVE AI PROJECT SCOPE & SPRINT ESTIMATOR
+         ====================================================================== */
+      const ESTIMATOR_BLUEPRINTS = {
+        "knowledge-bot": {
+          sprintOption: "Custom Hybrid RAG Knowledge Assistant (1–2 Weeks)",
+          title: "Hybrid RAG Knowledge Assistant",
+          summary: "Combines BM25 sparse keyword matching + dense vector embeddings with cross-encoder reranking so your team gets page-cited answers without hallucinations.",
+          stack: ["Python", "FastAPI", "React", "BM25 + Qdrant/ChromaDB", "RRF Reranker", "Docker"],
+          deliverables: [
+            "Automated PDF/Docx/Notion ingestion & semantic chunking pipeline",
+            "Hybrid BM25 + vector retriever with inline page & source citations",
+            "Streaming FastAPI backend + clean React chat interface",
+            "Automated faithfulness & recall evaluation suite + Docker setup"
+          ]
+        },
+        "slash-api-bills": {
+          sprintOption: "Local / Open-Source LLM Migration (1 Week)",
+          title: "Self-Hosted Ollama & Local Vector Stack",
+          summary: "Replaces expensive recurring OpenAI/Anthropic bills with containerized open-source models running on your own private cloud or on-premise GPU.",
+          stack: ["Ollama / vLLM", "Gemma / Qwen / Llama", "FastAPI Proxy", "ChromaDB", "Docker Compose"],
+          deliverables: [
+            "Quantized open-source LLM deployment with OpenAI-compatible API",
+            "On-disk ChromaDB/FAISS vector store with zero external egress",
+            "Latency, VRAM, and throughput benchmark report on your hardware",
+            "One-command Docker Compose deployment & handover guide"
+          ]
+        },
+        "ai-saas-mvp": {
+          sprintOption: "AI SaaS MVP / Full-Stack Prototype (2–4 Weeks)",
+          title: "End-to-End Full-Stack AI SaaS Application",
+          summary: "Takes your product from database schema to a multi-user web app with authentication, role-based dashboards, and production AI workflows.",
+          stack: ["FastAPI", "React / Next.js", "PostgreSQL / MongoDB", "JWT RBAC", "LangChain / Agents", "Docker"],
+          deliverables: [
+            "Multi-tenant backend with JWT auth & role-based access control",
+            "Responsive React frontend with real-time streaming AI UX",
+            "Custom AI agent / RAG workflow integrated with your database",
+            "Cloud deployment, CI/CD setup & 100% source code ownership"
+          ]
+        },
+        "multimodal-pipeline": {
+          sprintOption: "Custom Multimodal / Full-Stack Build",
+          title: "Automated Audio, Video RAG & Lip-Sync Studio",
+          summary: "Transforms raw lecture, webinar, or call recordings into searchable timestamped knowledge bases and automated presenter clips.",
+          stack: ["Whisper / Groq ASR", "Gemini", "Video RAG", "FFmpeg / MoviePy", "Avatar Lip-Sync", "FastAPI"],
+          deliverables: [
+            "High-speed word-timestamped transcription pipeline",
+            "Timestamped Video RAG chatbot for instant jump-to-moment Q&A",
+            "Automated FFmpeg/MoviePy video clipping & avatar lip-sync synthesis",
+            "Clean web dashboard & REST API integration"
+          ]
+        }
+      };
+
+      let selectedGoalKey = "knowledge-bot";
+      let selectedTimelineLabel = "1 Week Fast-Track Sprint";
+
+      const estTimelineBadge = document.getElementById("estTimelineBadge");
+      const estBlueprintTitle = document.getElementById("estBlueprintTitle");
+      const estBlueprintSummary = document.getElementById("estBlueprintSummary");
+      const estStackTags = document.getElementById("estStackTags");
+      const estDeliverablesList = document.getElementById("estDeliverablesList");
+
+      function renderEstimator() {
+        const bp = ESTIMATOR_BLUEPRINTS[selectedGoalKey] || ESTIMATOR_BLUEPRINTS["knowledge-bot"];
+        estTimelineBadge.textContent = selectedTimelineLabel;
+        estBlueprintTitle.textContent = bp.title;
+        estBlueprintSummary.textContent = bp.summary;
+
+        estStackTags.innerHTML = bp.stack.map(function (s) {
+          return '<span class="tech-pill">' + s + '</span>';
+        }).join("");
+
+        estDeliverablesList.innerHTML = bp.deliverables.map(function (d) {
+          return '<li><span class="check-mark">✓</span><span>' + d + '</span></li>';
+        }).join("");
+      }
+
+      renderEstimator();
+
+      document.querySelectorAll("#goalChoices .choice-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll("#goalChoices .choice-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          selectedGoalKey = btn.getAttribute("data-goal");
+          renderEstimator();
+        });
+      });
+
+      document.querySelectorAll("#timelineChoices .time-pill").forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          document.querySelectorAll("#timelineChoices .time-pill").forEach(function (p) { p.classList.remove("active"); });
+          pill.classList.add("active");
+          selectedTimelineLabel = pill.getAttribute("data-time");
+          renderEstimator();
+        });
+      });
+
+      document.getElementById("lockEstimatorBtn").addEventListener("click", function () {
+        const bp = ESTIMATOR_BLUEPRINTS[selectedGoalKey];
+        const selectEl = document.getElementById("sprintSelect");
+        const notesEl = document.getElementById("clientNotes");
+        selectEl.value = bp.sprintOption;
+        notesEl.value =
+          "Target Blueprint: " + bp.title + "\n" +
+          "Target Timeline: " + selectedTimelineLabel + "\n" +
+          "Preferred Stack: " + bp.stack.join(", ") + "\n\n" +
+          "Project Details: ";
+        document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+        notesEl.focus();
+        showToast("Scope locked into Project Brief!");
+      });
+
+      /* ======================================================================
+         4. ALL 6 AUTHENTIC CASE STUDIES + INLINE SVG DIAGRAMS + DUAL MODALS
+         ====================================================================== */
+      const CASE_STUDIES = [
+        {
+          id: "hybrid-rag",
+          category: "rag-agents",
+          categoryLabel: "RAG & Agents",
+          title: "Enterprise-Grade Hybrid RAG Platform",
+          outcome: "BM25 + Vector RRF · Cross-Encoder Reranking · Interactive UI",
+          problem: "Pure vector search misses exact product IDs, legal clauses, and domain acronyms, causing LLM hallucinations.",
+          solution: "Engineered a dual-retriever FastAPI + React system fusing BM25 sparse search and dense vector embeddings via Reciprocal Rank Fusion (RRF) and cross-encoder reranking.",
+          impact: "High-precision grounded answers with inline source citations and automated retrieval quality gates.",
+          demoUrl: "https://github.com/NandiniVallabi",
+          demoWalkthrough: [
+            { time: "00:00 – 00:15", step: "Multi-Format Document Ingestion", detail: "Uploading complex PDFs and technical manuals into dual BM25 + dense vector indexes." },
+            { time: "00:15 – 00:38", step: "Hybrid RRF + Cross-Encoder Reranking", detail: "Querying exact clause codes alongside natural-language questions and inspecting top-ranked chunks." },
+            { time: "00:38 – 01:00", step: "Page-Cited Streaming UI", detail: "Verifying inline source badges and faithfulness scores in the interactive React workspace." }
+          ],
+          svg: '<svg viewBox="0 0 320 84" width="100%" height="100%" fill="none"><rect x="10" y="14" width="68" height="22" rx="6" fill="rgba(16,185,129,0.16)" stroke="#10b981" stroke-width="1.3"/><text x="44" y="28" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">BM25 Sparse</text><rect x="10" y="48" width="68" height="22" rx="6" fill="rgba(6,182,212,0.16)" stroke="#06b6d4" stroke-width="1.3"/><text x="44" y="62" text-anchor="middle" fill="#06b6d4" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">Vector Dense</text><path d="M78 25H110M78 59H110" stroke="#10b981" stroke-width="1.4" stroke-dasharray="3 3"/><rect x="110" y="24" width="76" height="36" rx="8" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="148" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">RRF Fusion</text><text x="148" y="51" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">+ Reranker</text><path d="M186 42H214" stroke="#10b981" stroke-width="1.5"/><rect x="214" y="24" width="96" height="36" rx="8" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.3"/><text x="262" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">FastAPI + UI</text><text x="262" y="51" text-anchor="middle" fill="#06b6d4" font-family="JetBrains Mono,monospace" font-size="7.5">Cited Answers</text></svg>',
+          stack: ["Python", "FastAPI", "React", "BM25", "ChromaDB / Qdrant", "RRF", "Cross-Encoder"],
+          deliverables: "Ingestion pipeline, hybrid retrieval & reranking engine, evaluation harness, streaming FastAPI backend, and React UI.",
+          nodes: [
+            { title: "Node 1 · Dual Sparse + Dense Ingestion", detail: "Chunks enterprise documents into both BM25 lexical indexes and dense vector embeddings." },
+            { title: "Node 2 · Reciprocal Rank Fusion (RRF)", detail: "Merges exact keyword hits with semantic similarity scores across heterogeneous document formats." },
+            { title: "Node 3 · Cross-Encoder Reranking", detail: "Re-scores top candidate passages before context assembly to eliminate irrelevant noise." },
+            { title: "Node 4 · Automated Retrieval Evaluation", detail: "Runs faithfulness and recall@k regression checks prior to deployment." }
+          ]
+        },
+        {
+          id: "auralife",
+          category: "multimodal-edge",
+          categoryLabel: "Multi-Modal & Edge AI",
+          title: "AuraLife — Local Privacy-First AI Co-Pilot",
+          outcome: "$0.00 Recurring API Cost · 100% Air-Gapped Ollama",
+          problem: "Users and privacy-sensitive teams cannot upload personal documents, notes, and schedules to external cloud LLM APIs.",
+          solution: "Built a fully Dockerized local AI co-pilot powered by Ollama, ChromaDB semantic search, FastAPI, and React that runs 100% offline on local hardware.",
+          impact: "Zero recurring cloud token bills and complete data sovereignty with zero external network egress.",
+          repoUrl: "https://github.com/NandiniVallabi/Aura-Life",
+          demoUrl: "https://github.com/NandiniVallabi/Aura-Life",
+          demoWalkthrough: [
+            { time: "00:00 – 00:18", step: "One-Command Docker Compose Boot", detail: "Launching FastAPI, React, ChromaDB, and local Ollama containers with zero external API keys." },
+            { time: "00:18 – 00:40", step: "Private Document Indexing", detail: "Dropping personal PDFs and notes into ChromaDB local disk storage." },
+            { time: "00:40 – 01:00", step: "Offline Semantic Q&A", detail: "Running real-time local inference with $0 token cost and zero network egress." }
+          ],
+          svg: '<svg viewBox="0 0 320 84" width="100%" height="100%" fill="none"><rect x="12" y="24" width="76" height="36" rx="8" fill="rgba(6,182,212,0.15)" stroke="#06b6d4" stroke-width="1.3"/><text x="50" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">React App</text><text x="50" y="51" text-anchor="middle" fill="#06b6d4" font-family="JetBrains Mono,monospace" font-size="7.5">Local Vault</text><path d="M88 42H118" stroke="#10b981" stroke-width="1.5"/><rect x="118" y="24" width="80" height="36" rx="8" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5"/><text x="158" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">FastAPI</text><text x="158" y="51" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">+ ChromaDB</text><path d="M198 42H226" stroke="#10b981" stroke-width="1.5"/><rect x="226" y="20" width="84" height="44" rx="8" fill="rgba(16,185,129,0.22)" stroke="#10b981" stroke-width="1.5"/><text x="268" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">Ollama LLM</text><text x="268" y="50" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">Docker · $0 API</text></svg>',
+          stack: ["Python", "FastAPI", "React", "Ollama", "ChromaDB", "Docker"],
+          deliverables: "One-command Docker Compose stack, local ChromaDB indexing service, FastAPI streaming endpoints, and React UI.",
+          nodes: [
+            { title: "Node 1 · React Document & Life Workspace", detail: "Responsive frontend for uploading PDFs/notes and chatting with personal knowledge collections." },
+            { title: "Node 2 · FastAPI Local Orchestrator", detail: "Manages file parsing, semantic chunking, and streaming inference requests locally." },
+            { title: "Node 3 · Persistent ChromaDB Storage", detail: "Stores vector embeddings on local disk volumes so private files never leave the device." },
+            { title: "Node 4 · Containerized Ollama Inference", detail: "Serves quantized open-source LLMs locally inside Docker with zero API fees." }
+          ]
+        },
+        {
+          id: "edusync",
+          category: "multimodal-edge",
+          categoryLabel: "Multi-Modal & Edge AI",
+          title: "EduSync (SOTA Video Studio) — Multi-Modal Classroom Pipeline",
+          outcome: "Whisper/Groq + Gemini + Video RAG + Automated Lip-Sync",
+          problem: "Students struggle to search long recorded lectures, while educators spend hours manually editing and dubbing training videos.",
+          solution: "Orchestrated Whisper/Groq transcription, Gemini script structuring, timestamped Video RAG Q&A, FFmpeg/MoviePy automated assembly, and AI avatar lip-sync generation.",
+          impact: "Instant jump-to-timestamp Q&A across lecture libraries plus automated presenter video synthesis.",
+          demoUrl: "https://github.com/NandiniVallabi",
+          demoWalkthrough: [
+            { time: "00:00 – 00:20", step: "Whisper / Groq Timestamped Transcription", detail: "Ingesting a 45-minute lecture and extracting word-level JSON timestamps in seconds." },
+            { time: "00:20 – 00:42", step: "Interactive Video RAG Q&A", detail: "Asking a concept question and jumping straight to the exact video timestamp." },
+            { time: "00:42 – 01:00", step: "FFmpeg Clipping & Avatar Lip-Sync", detail: "Generating a short summary clip with synchronized AI presenter lip movements." }
+          ],
+          svg: '<svg viewBox="0 0 320 84" width="100%" height="100%" fill="none"><rect x="10" y="24" width="82" height="36" rx="8" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.3"/><text x="51" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">Whisper/Groq</text><text x="51" y="51" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">Gemini + ASR</text><path d="M92 42H118" stroke="#10b981" stroke-width="1.5"/><rect x="118" y="24" width="84" height="36" rx="8" fill="rgba(6,182,212,0.16)" stroke="#06b6d4" stroke-width="1.5"/><text x="160" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">Video RAG</text><text x="160" y="51" text-anchor="middle" fill="#06b6d4" font-family="JetBrains Mono,monospace" font-size="7.5">FFmpeg/MoviePy</text><path d="M202 42H228" stroke="#10b981" stroke-width="1.5"/><rect x="228" y="24" width="82" height="36" rx="8" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.3"/><text x="269" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">Lip-Sync AI</text><text x="269" y="51" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">Avatar Output</text></svg>',
+          stack: ["Python", "Whisper", "Groq", "Gemini", "Video RAG", "FFmpeg", "MoviePy", "Lip-Sync AI"],
+          deliverables: "Automated ASR transcription pipeline, timestamped Video RAG chatbot, FFmpeg/MoviePy renderer, and avatar lip-sync module.",
+          nodes: [
+            { title: "Node 1 · Whisper / Groq Speech-to-Text", detail: "Generates word-accurate transcripts with start/end timestamps from classroom recordings." },
+            { title: "Node 2 · Gemini + Timestamped Video RAG", detail: "Structures lecture chapters and answers student questions with clickable video timestamps." },
+            { title: "Node 3 · FFmpeg & MoviePy Video Assembly", detail: "Programmatically cuts, merges, and formats video segments without manual timeline editing." },
+            { title: "Node 4 · Automated Avatar Lip-Sync", detail: "Generates synchronized presenter lip-sync clips from synthesized or narrated audio tracks." }
+          ]
+        },
+        {
+          id: "retailpulse",
+          category: "fullstack-lms",
+          categoryLabel: "Full-Stack & LMS",
+          title: "RetailPulse — AI Customer Analytics & Demand Forecasting",
+          outcome: "RFM Customer Segmentation + Inventory Forecasting (Zidio)",
+          problem: "Retail teams face stockouts on high-velocity SKUs and capital lockup on slow-moving inventory due to static spreadsheet planning.",
+          solution: "Built predictive ML demand forecasting models and RFM customer segmentation pipelines paired with an interactive inventory analytics dashboard at Zidio Development.",
+          impact: "Data-driven reorder visibility and targeted customer retention cohorts.",
+          demoUrl: "https://github.com/NandiniVallabi",
+          demoWalkthrough: [
+            { time: "00:00 – 00:20", step: "RFM Cohort Segmentation", detail: "Exploring high-value, at-risk, and seasonal customer clusters from historical order logs." },
+            { time: "00:20 – 00:42", step: "SKU Demand Curve Forecasting", detail: "Inspecting multi-week inventory demand predictions and safety-stock thresholds." },
+            { time: "00:42 – 01:00", step: "Interactive KPI Dashboard", detail: "Filtering category performance and exportable reorder recommendations." }
+          ],
+          svg: '<svg viewBox="0 0 320 84" width="100%" height="100%" fill="none"><rect x="14" y="18" width="128" height="48" rx="8" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.3"/><path d="M26 54L50 42L72 47L98 28L128 22" stroke="#10b981" stroke-width="2" stroke-linecap="round"/><circle cx="98" cy="28" r="3" fill="#06b6d4"/><circle cx="128" cy="22" r="3" fill="#10b981"/><path d="M142 42H172" stroke="#10b981" stroke-width="1.5"/><rect x="172" y="22" width="134" height="40" rx="8" fill="rgba(6,182,212,0.14)" stroke="#06b6d4" stroke-width="1.3"/><text x="239" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">Predictive ML</text><text x="239" y="51" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">Inventory Dashboard</text></svg>',
+          stack: ["Python", "Scikit-Learn", "Time-Series ML", "RFM Segmentation", "Analytics Dashboard"],
+          deliverables: "Feature engineering pipeline, customer segmentation model, SKU demand forecaster, and interactive KPI dashboard.",
+          nodes: [
+            { title: "Node 1 · Transaction & Cohort Feature Store", detail: "Aggregates historical order frequency, recency, monetary value, and seasonal signals." },
+            { title: "Node 2 · Customer Segmentation Engine", detail: "Clusters buyers into actionable retention and VIP tiers for targeted campaigns." },
+            { title: "Node 3 · Time-Series Demand Forecasting", detail: "Forecasts SKU-level future demand to prevent overstocking and stockouts." },
+            { title: "Node 4 · Executive Inventory Dashboard", detail: "Presents reorder thresholds, cohort trends, and demand curves in a clean web view." }
+          ]
+        },
+        {
+          id: "telugu-voice",
+          category: "multimodal-edge",
+          categoryLabel: "Multi-Modal & Edge AI",
+          title: "Telugu Voice-to-Voice Call-Audit Edge AI Benchmark",
+          outcome: "Gemma 3n E2B-IT vs Qwen2.5-Audio-7B · RTX 6000 Ada",
+          problem: "Regional Indian language call-audit systems suffer from high cloud latency and poor Telugu accuracy in generic speech APIs.",
+          solution: "Benchmarked Gemma 3n E2B-IT and Qwen2.5-Audio-7B on an NVIDIA RTX 6000 Ada GPU and 128-core Intel Xeon Gold server for a low-latency Telugu voice-to-voice call-audit PoC.",
+          impact: "Established empirical latency, VRAM, and transcription accuracy benchmarks for on-premise regional voice deployments.",
+          demoUrl: "https://github.com/NandiniVallabi",
+          demoWalkthrough: [
+            { time: "00:00 – 00:20", step: "Telugu Call-Audio Benchmark Harness", detail: "Feeding conversational Telugu call recordings into local audio-native multimodal models." },
+            { time: "00:20 – 00:42", step: "Gemma 3n E2B-IT vs Qwen2.5-Audio-7B", detail: "Comparing WER, compliance-flag accuracy, and VRAM footprint on RTX 6000 Ada." },
+            { time: "00:42 – 01:00", step: "Edge Call-Audit Output", detail: "Reviewing structured call-audit summaries and low-latency voice responses." }
+          ],
+          svg: '<svg viewBox="0 0 320 84" width="100%" height="100%" fill="none"><rect x="10" y="24" width="76" height="36" rx="8" fill="rgba(6,182,212,0.15)" stroke="#06b6d4" stroke-width="1.3"/><text x="48" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">Telugu Audio</text><text x="48" y="51" text-anchor="middle" fill="#06b6d4" font-family="JetBrains Mono,monospace" font-size="7.5">Call-Audit PoC</text><path d="M86 42H112" stroke="#10b981" stroke-width="1.5"/><rect x="112" y="18" width="96" height="48" rx="8" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5"/><text x="160" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">Gemma 3n E2B</text><text x="160" y="50" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">vs Qwen2.5-Audio</text><path d="M208 42H232" stroke="#10b981" stroke-width="1.5"/><rect x="232" y="24" width="78" height="36" rx="8" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="1.3"/><text x="271" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">RTX 6000 Ada</text><text x="271" y="51" text-anchor="middle" fill="#06b6d4" font-family="JetBrains Mono,monospace" font-size="7.5">128-Core Xeon</text></svg>',
+          stack: ["Gemma 3n E2B-IT", "Qwen2.5-Audio-7B", "NVIDIA RTX 6000 Ada", "128-Core Intel Xeon Gold", "Python"],
+          deliverables: "Benchmarking harness, Telugu call-audit evaluation suite, GPU/CPU memory & latency profiling report, and PoC inference pipeline.",
+          nodes: [
+            { title: "Node 1 · Telugu Call-Audio Evaluation Harness", detail: "Standardizes conversational Telugu audio clips across realistic call-center noise profiles." },
+            { title: "Node 2 · Gemma 3n E2B-IT vs Qwen2.5-Audio-7B", detail: "Compares audio-native multimodal understanding, WER, and instruction adherence." },
+            { title: "Node 3 · RTX 6000 Ada & 128-Core Xeon Gold Profiling", detail: "Measures time-to-first-audio (TTFA), throughput, and VRAM efficiency under concurrent load." },
+            { title: "Node 4 · Edge Call-Audit PoC Architecture", detail: "Delivers actionable model selection guidance for on-premise regional voice deployments." }
+          ]
+        },
+        {
+          id: "codegnan-lms",
+          category: "fullstack-lms",
+          categoryLabel: "Full-Stack & LMS",
+          title: "Guided Projects & Corporate Relations LMS Microservice",
+          outcome: "FastAPI · JWT RBAC · PostgreSQL/MongoDB · Mentor Analytics",
+          problem: "Fragmented student records across training and placement teams caused duplicate enrollments and delayed mentor feedback.",
+          solution: "Built a multi-tenant LMS microservice at Codegnan IT Solutions featuring FastAPI, JWT RBAC, PostgreSQL/MongoDB persistence, mentor analytics feedback, and an automated email notification service.",
+          impact: "Unified student lifecycle tracking with role-isolated dashboards and automated milestone alerts.",
+          demoUrl: "https://github.com/NandiniVallabi",
+          demoWalkthrough: [
+            { time: "00:00 – 00:20", step: "JWT Role-Based Login & Canonical Enrollment", detail: "Demonstrating isolated views for Admins, Mentors, Corporate Relations, and Students." },
+            { time: "00:20 – 00:42", step: "Mentor Project Review & Analytics", detail: "Submitting structured project evaluations and tracking cohort completion metrics." },
+            { time: "00:42 – 01:00", step: "Automated Email Notification Service", detail: "Triggering instant milestone and placement status alerts via background workers." }
+          ],
+          svg: '<svg viewBox="0 0 320 84" width="100%" height="100%" fill="none"><rect x="10" y="24" width="78" height="36" rx="8" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.3"/><text x="49" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="600">FastAPI + JWT</text><text x="49" y="51" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">RBAC Auth</text><path d="M88 42H116" stroke="#10b981" stroke-width="1.5"/><rect x="116" y="22" width="88" height="40" rx="8" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="160" y="39" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">LMS Service</text><text x="160" y="50" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono,monospace" font-size="7.5">Email + Analytics</text><path d="M204 33H230M204 51H230" stroke="#06b6d4" stroke-width="1.4"/><rect x="230" y="14" width="80" height="22" rx="6" fill="rgba(6,182,212,0.15)" stroke="#06b6d4" stroke-width="1.2"/><text x="270" y="28" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8" font-weight="600">PostgreSQL</text><rect x="230" y="48" width="80" height="22" rx="6" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.2"/><text x="270" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono,monospace" font-size="8" font-weight="600">MongoDB</text></svg>',
+          stack: ["FastAPI", "React", "PostgreSQL", "MongoDB", "JWT Auth", "Mentor Analytics", "Email Service"],
+          deliverables: "Multi-tenant REST APIs, JWT RBAC middleware, canonical enrollment deduplication, mentor analytics feedback module, and email notification service.",
+          nodes: [
+            { title: "Node 1 · JWT Auth & Multi-Tenant RBAC", detail: "Isolates permissions across Admins, Corporate Relations Managers, Mentors, and Students." },
+            { title: "Node 2 · Canonical Single-Enrollment Deduplication", detail: "Resolves cross-portal student identities across PostgreSQL and MongoDB." },
+            { title: "Node 3 · Mentor Analytics & Feedback Engine", detail: "Tracks project rubric scores, cohort completion velocity, and placement readiness." },
+            { title: "Node 4 · Automated Email Notification Service", detail: "Dispatches real-time submission confirmations, mentor reviews, and placement alerts." }
+          ]
+        }
+      ];
+
+      const projectsGrid = document.getElementById("projectsGrid");
+
+      function renderProjects(filterKey) {
+        const list = filterKey === "all"
+          ? CASE_STUDIES
+          : CASE_STUDIES.filter(function (item) { return item.category === filterKey; });
+
+        projectsGrid.innerHTML = list.map(function (p) {
+          const stackHtml = p.stack.map(function (s) {
+            return '<span class="tech-pill">' + s + '</span>';
+          }).join("");
+
+          const repoLink = p.repoUrl
+            ? '<a href="' + p.repoUrl + '" target="_blank" rel="noopener noreferrer" class="btn-card" style="flex:0 0 auto; padding:0.62rem 0.85rem;">GitHub ↗</a>'
+            : "";
+
+          return (
+            '<article class="spotlight-card project-card">' +
+              '<div>' +
+                '<div class="svg-banner">' + p.svg + '</div>' +
+                '<div class="project-tag">' + p.categoryLabel + '</div>' +
+                '<h3 class="project-title">' + p.title + '</h3>' +
+                '<div class="outcome-chip">' + p.outcome + '</div>' +
+                '<div class="pso-block">' +
+                  '<div class="pso-row"><strong>Problem:</strong> ' + p.problem + '</div>' +
+                  '<div class="pso-row"><strong>Solution:</strong> ' + p.solution + '</div>' +
+                  '<div class="pso-row"><strong>Outcome:</strong> ' + p.impact + '</div>' +
+                '</div>' +
+                '<div class="tech-tags">' + stackHtml + '</div>' +
+              '</div>' +
+              '<div class="card-footer-actions">' +
+                '<button type="button" class="btn-card inspect-arch-btn" data-id="' + p.id + '">Inspect Architecture</button>' +
+                '<button type="button" class="btn-card walkthrough-btn" data-id="' + p.id + '">60s Walkthrough</button>' +
+                repoLink +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+
+        bindSpotlightCards();
+
+        document.querySelectorAll(".inspect-arch-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            openArchModal(btn.getAttribute("data-id"));
+          });
+        });
+
+        document.querySelectorAll(".walkthrough-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            openDemoModal(btn.getAttribute("data-id"));
+          });
+        });
+      }
+
+      renderProjects("all");
+
+      document.querySelectorAll(".filter-pill").forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          document.querySelectorAll(".filter-pill").forEach(function (p) { p.classList.remove("active"); });
+          pill.classList.add("active");
+          renderProjects(pill.getAttribute("data-filter"));
+        });
+      });
+
+      /* ======================================================================
+         5. ARCHITECTURE MODAL LOGIC
+         ====================================================================== */
+      const archModal = document.getElementById("archModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+
+      function openArchModal(id) {
+        const proj = CASE_STUDIES.find(function (item) { return item.id === id; });
+        if (!proj) return;
+
+        document.getElementById("modalTag").textContent = proj.categoryLabel;
+        document.getElementById("modalTitle").textContent = proj.title;
+        document.getElementById("modalOutcome").textContent = proj.outcome;
+
+        document.getElementById("modalPso").innerHTML =
+          '<div class="pso-row"><strong>Business Problem:</strong> ' + proj.problem + '</div>' +
+          '<div class="pso-row"><strong>Engineered Solution:</strong> ' + proj.solution + '</div>' +
+          '<div class="pso-row"><strong>Measured Outcome:</strong> ' + proj.impact + '</div>';
+
+        document.getElementById("modalNodes").innerHTML = proj.nodes.map(function (n) {
+          return (
+            '<div class="node-step-card">' +
+              '<div style="font-weight:700; font-size:0.9rem; margin-bottom:0.2rem;">' + n.title + '</div>' +
+              '<div style="font-size:0.85rem; color:var(--text-secondary);">' + n.detail + '</div>' +
+            '</div>'
+          );
+        }).join("");
+
+        document.getElementById("modalDeliverables").textContent = proj.deliverables;
+
+        document.getElementById("modalTags").innerHTML = proj.stack.map(function (t) {
+          return '<span class="tech-pill">' + t + '</span>';
+        }).join("");
+
+        const ghBtn = document.getElementById("modalGithubLink");
+        if (proj.repoUrl) {
+          ghBtn.href = proj.repoUrl;
+          ghBtn.style.display = "inline-flex";
+        } else {
+          ghBtn.style.display = "none";
+        }
+
+        document.getElementById("modalScopeBtn").onclick = function () {
+          archModal.classList.remove("open");
+          const notes = document.getElementById("clientNotes");
+          notes.value = "Hi Nandini, I'd like to build a system inspired by \"" + proj.title + "\" (" + proj.stack.join(", ") + "). ";
+          document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+          notes.focus();
+        };
+
+        archModal.classList.add("open");
+      }
+
+      closeModalBtn.addEventListener("click", function () {
+        archModal.classList.remove("open");
+      });
+
+      archModal.addEventListener("click", function (e) {
+        if (e.target === archModal) archModal.classList.remove("open");
+      });
+
+      /* ======================================================================
+         5B. 60S WALKTHROUGH DEMO MODAL LOGIC
+         ====================================================================== */
+      const demoModal = document.getElementById("demoModal");
+      const closeDemoModalBtn = document.getElementById("closeDemoModalBtn");
+
+      function openDemoModal(id) {
+        const proj = CASE_STUDIES.find(function (item) { return item.id === id; });
+        if (!proj) return;
+
+        document.getElementById("demoModalTitle").textContent = proj.title;
+        document.getElementById("demoModalSubtitle").textContent = proj.outcome;
+
+        const extLink = document.getElementById("demoExternalVideoLink");
+        extLink.href = proj.demoUrl || "https://github.com/NandiniVallabi";
+
+        document.getElementById("demoStoryboardSteps").innerHTML = proj.demoWalkthrough.map(function (w) {
+          return (
+            '<div style="padding:0.72rem 0.85rem; border-radius:9px; background:rgba(15,23,42,0.85); border:1px solid rgba(148,163,184,0.18);">' +
+              '<div class="font-mono" style="font-size:0.7rem; color:#34d399; margin-bottom:0.18rem;">' + w.time + ' · ' + w.step + '</div>' +
+              '<div style="font-size:0.84rem; color:#cbd5e1;">' + w.detail + '</div>' +
+            '</div>'
+          );
+        }).join("");
+
+        document.getElementById("demoRequestLiveBtn").onclick = function () {
+          demoModal.classList.remove("open");
+          const notes = document.getElementById("clientNotes");
+          notes.value = "Hi Nandini, I'd love a live walkthrough of \"" + proj.title + "\" and to discuss how we can adapt it for our team. ";
+          document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+          notes.focus();
+        };
+
+        demoModal.classList.add("open");
+      }
+
+      closeDemoModalBtn.addEventListener("click", function () {
+        demoModal.classList.remove("open");
+      });
+
+      demoModal.addEventListener("click", function (e) {
+        if (e.target === demoModal) demoModal.classList.remove("open");
+      });
+      });
+
+      function buildProjectBrief() {
+        const sprint = sprintSelect.value;
+        const name = document.getElementById("clientName").value.trim() || "Prospective Client";
+        const email = document.getElementById("clientEmail").value.trim() || "Not provided";
+        const notes = document.getElementById("clientNotes").value.trim() || "Interested in scoping an AI / Full-Stack sprint.";
+
+        return (
+          "Hi Nandini,\n\n" +
+          "I would like to start a freelance project inquiry:\n" +
+          "• Sprint / Scope: " + sprint + "\n" +
+          "• Name: " + name + "\n" +
+          "• Email: " + email + "\n\n" +
+          "Project Goals & Timeline:\n" + notes + "\n\n" +
+          "Best regards,\n" + name
+        );
+      }
+
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 3000);
+      }
+
+      function copyText(text, successMsg) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMsg);
+        } catch (e) {
+          showToast("Email: " + EMAIL);
+        }
+        document.body.removeChild(ta);
+      }
+
+      document.getElementById("copyEmailBtn").addEventListener("click", function () {
+        copyText(EMAIL, "Copied " + EMAIL + " to clipboard!");
+      });
+
+      document.getElementById("copyBriefBtn").addEventListener("click", function () {
+        copyText(buildProjectBrief(), "Project brief copied! Ready to send to " + EMAIL);
+      });
+
+      document.getElementById("briefForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const sprint = sprintSelect.value;
+        const name = document.getElementById("clientName").value.trim();
+        const subject = encodeURIComponent("Freelance Inquiry: " + sprint + (name ? " — " + name : ""));
+        const body = encodeURIComponent(buildProjectBrief());
+        showToast("Opening email client to " + EMAIL + "...");
+        window.location.href = "mailto:" + EMAIL + "?subject=" + subject + "&body=" + body;
+      });
+
+      /* ======================================================================
+         7. CURSOR-SPOTLIGHT HOVER EFFECT ON CARDS
+         ====================================================================== */
+      function bindSpotlightCards() {
+        document.querySelectorAll(".spotlight-card").forEach(function (card) {
+          if (card.dataset.spotlightBound) return;
+          card.dataset.spotlightBound = "1";
+          card.addEventListener("mousemove", function (e) {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty("--mouse-x", (e.clientX - rect.left) + "px");
+            card.style.setProperty("--mouse-y", (e.clientY - rect.top) + "px");
+          });
+        });
+      }
+
+      bindSpotlightCards();
+    })();
+  </script>
+</body>
+</html>
